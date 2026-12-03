@@ -40,7 +40,7 @@ const SERVICES: ServiceItem[] = [
     icon: '/technical services.png',
     title: 'Technical Services',
     description: 'Providing specialized technical support, AMC/CAMC, repairs, maintenance and project execution to ensure optimal asset performance.',
-    href: '/services/technical-services',
+    href: '/services/technical-services',   
   },
   {
     id: 'Audit & Offerings',
@@ -53,7 +53,7 @@ const SERVICES: ServiceItem[] = [
     id: 'Allied Services',
     icon: '/allied services.png',
     title: 'Allied Services',
-    description: 'Delivering complementary facility support services to enhance operational efficiency, workplace experience and overall facility management.',
+    description: 'Delivering      facility support services to enhance operational efficiency, workplace experience and overall facility management.',
     href: '/services/allied-services',
   },
 ];
