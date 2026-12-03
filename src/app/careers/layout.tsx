@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Explore career opportunities at Ina TechFM. Join our team of 3,000+ facility management engineers, technical supervisors, HVAC specialists, and operations leaders across India.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/careers",
+    canonical: "https://www.inatechfm.com/careers",
   },
   keywords: [
     "Careers at Ina TechFM",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Careers at Ina TechFM | Engineering & Facility Management Jobs",
     description:
       "Apply for open positions in technical facility management, operations, and engineering across India.",
-    url: "https://inatechfmglobal.com/careers",
+    url: "https://www.inatechfm.com/careers",
     type: "website",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Careers at Ina TechFM" }],
   },
@@ -34,12 +34,12 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebPage",
   name: "Careers at Ina TechFM",
-  url: "https://inatechfmglobal.com/careers",
+  url: "https://www.inatechfm.com/careers",
   breadcrumb: {
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://inatechfmglobal.com" },
-      { "@type": "ListItem", position: 2, name: "Careers", item: "https://inatechfmglobal.com/careers" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.inatechfm.com" },
+      { "@type": "ListItem", position: 2, name: "Careers", item: "https://www.inatechfm.com/careers" },
     ],
   },
 };

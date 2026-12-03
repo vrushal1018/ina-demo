@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Leading hard facility management services across India. Expert electro-mechanical, HVAC, plumbing & sanitation, civil fabric, and fire life safety maintenance.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/services/hard-fm",
+    canonical: "https://www.inatechfm.com/services/hard-fm",
   },
   keywords: [
     "Hard Facility Management Services",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     title: "Hard Facility Management Services | Ina TechFM India",
     description:
       "Comprehensive hard facility management services across India. Reliable upkeep of electro-mechanical, HVAC, civil, and fire systems.",
-    url: "https://inatechfmglobal.com/services/hard-fm",
+    url: "https://www.inatechfm.com/services/hard-fm",
     type: "website",
     images: [
       {
@@ -48,7 +48,7 @@ const jsonLd = {
   provider: {
     "@type": "Corporation",
     name: "Ina TechFM",
-    url: "https://inatechfmglobal.com",
+    url: "https://www.inatechfm.com",
   },
   areaServed: {
     "@type": "Country",
@@ -56,7 +56,7 @@ const jsonLd = {
   },
   description:
     "End-to-end hard facility management services covering plumbing & sanitation, civil building fabric, electro-mechanical, and fire safety systems across India.",
-  url: "https://inatechfmglobal.com/services/hard-fm",
+  url: "https://www.inatechfm.com/services/hard-fm",
 };
 
 export default function HardFMLayout({

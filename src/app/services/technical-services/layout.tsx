@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Leading provider of technical facility management services and engineering maintenance services across India. 24x7 MEP infrastructure, HVAC, high-voltage substations, and predictive maintenance.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/services/technical-services",
+    canonical: "https://www.inatechfm.com/services/technical-services",
   },
   keywords: [
     "Technical Facility Management Services",
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     title: "Technical Facility Management Services & Engineering Maintenance | Ina TechFM",
     description:
       "Enterprise technical facility management and engineering maintenance services across India. Unmatched uptime and asset lifecycle protection.",
-    url: "https://inatechfmglobal.com/services/technical-services",
+    url: "https://www.inatechfm.com/services/technical-services",
     type: "website",
     images: [
       {
@@ -48,7 +48,7 @@ const jsonLd = {
   provider: {
     "@type": "Corporation",
     name: "Ina TechFM",
-    url: "https://inatechfmglobal.com",
+    url: "https://www.inatechfm.com",
   },
   areaServed: {
     "@type": "Country",
@@ -56,7 +56,7 @@ const jsonLd = {
   },
   description:
     "Comprehensive technical facility management services and engineering maintenance services ensuring 24x7 operational continuity, MEP systems upkeep, and critical infrastructure management.",
-  url: "https://inatechfmglobal.com/services/technical-services",
+  url: "https://www.inatechfm.com/services/technical-services",
 };
 
 export default function TechnicalServicesLayout({

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 import { blogs } from "@/data/blogs";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://inatechfmglobal.com";
+  const baseUrl = "https://www.inatechfm.com";
   const now = new Date();
 
   // Core & Priority Service Pages
