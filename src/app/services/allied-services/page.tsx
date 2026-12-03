@@ -50,7 +50,7 @@ export default function AlliedServicesPage() {
             >
               <source media="(max-width: 768px)" srcSet="/allied-mobile-preview.webp" />
               <source media="(min-width: 769px)" srcSet="/allied2.jpg" />
-              <img src="/allied2.jpg" alt="" className="w-full h-full object-cover object-center" />
+              <img src="/allied2.jpg" alt="Allied Facility Management Services by Ina TechFM" className="w-full h-full object-cover object-center" />
             </picture>
             <video
               ref={videoRef}

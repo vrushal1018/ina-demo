@@ -54,7 +54,7 @@ export default function HardFMPage() {
             >
               <source media="(max-width: 768px)" srcSet="/hardfm-mobile-preview.webp" />
               <source media="(min-width: 769px)" srcSet="/hardfmmain.jpeg" />
-              <img src="/hardfmmain.jpeg" alt="" className="w-full h-full object-cover object-center" />
+              <img src="/hardfmmain.jpeg" alt="Hard Facility Management Services by Ina TechFM" className="w-full h-full object-cover object-center" />
             </picture>
             <video
               ref={videoRef}

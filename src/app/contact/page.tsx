@@ -116,9 +116,9 @@ export default function ContactPage() {
               <div className="hidden rounded-full bg-ina-blue/10 px-4 py-1.5 text-xs font-medium text-ina-blue">
                 Get in touch
               </div>
-              <h2 className="text-2xl sm:text-3xl lg:text-4xl font-normal text-ina-navy mb-3 tracking-normal">
+              <h1 className="text-2xl sm:text-3xl lg:text-4xl font-normal text-ina-navy mb-3 tracking-normal">
                 Contact Information
-              </h2>
+              </h1>
               <div className="w-16 h-1 bg-ina-blue mb-4 rounded-full" />
               <p className="text-ina-grey mb-5 leading-relaxed font-normal text-sm sm:text-base">
                 We help you find direction, remove friction, and keep your business moving

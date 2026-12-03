@@ -58,7 +58,7 @@ export default function TransitionServicesPage() {
             >
               <source media="(max-width: 768px)" srcSet="/transition-mobile-preview.webp" />
               <source media="(min-width: 769px)" srcSet="/transitionmain.jpg" />
-              <img src="/transitionmain.jpg" alt="" className="w-full h-full object-cover object-center" />
+              <img src="/transitionmain.jpg" alt="Facility Transition Management Services by Ina TechFM" className="w-full h-full object-cover object-center" />
             </picture>
             <video
               ref={videoRef}

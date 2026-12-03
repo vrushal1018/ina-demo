@@ -16,18 +16,43 @@ const nextConfig: NextConfig = {
       },
     ],
   },
-  allowedDevOrigins: ["192.168.31.24", "192.168.0.143", "localhost", "127.0.0.1", '192.168.0.235'],
+  allowedDevOrigins: ["192.168.31.24", "192.168.0.143", "localhost", "127.0.0.1", "192.168.0.235"],
   async redirects() {
     return [
       {
         source: "/sectors",
         destination: "/#sectors",
-        permanent: false,
+        permanent: true,
       },
       {
         source: "/sectors/:path*",
         destination: "/#sectors",
-        permanent: false,
+        permanent: true,
+      },
+    ];
+  },
+  async headers() {
+    return [
+      {
+        source: "/(.*)",
+        headers: [
+          {
+            key: "Strict-Transport-Security",
+            value: "max-age=63072000; includeSubDomains; preload",
+          },
+          {
+            key: "X-Content-Type-Options",
+            value: "nosniff",
+          },
+          {
+            key: "X-Frame-Options",
+            value: "SAMEORIGIN",
+          },
+          {
+            key: "Referrer-Policy",
+            value: "strict-origin-when-cross-origin",
+          },
+        ],
       },
     ];
   },
