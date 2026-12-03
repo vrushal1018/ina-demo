@@ -81,7 +81,7 @@ export default function RepairsAndServicing() {
         >
           <source media="(max-width: 768px)" srcSet="/repairs-mobile-preview.webp" />
           <source media="(min-width: 769px)" srcSet="/commercial.jpg" />
-          <img src="/commercial.jpg" alt="" className="w-full h-full object-cover object-center" />
+          <img src="/commercial.jpg" alt="Commercial Building Facility Management by Ina TechFM" className="w-full h-full object-cover object-center" />
         </picture>
         {/* Mobile Phone Video - ALWAYS technician_service_vertical.mp4 */}
         <video

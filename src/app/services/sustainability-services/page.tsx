@@ -58,7 +58,7 @@ export default function SustainabilityServicesPage() {
             >
               <source media="(max-width: 768px)" srcSet="/sustainability-mobile-preview.webp" />
               <source media="(min-width: 769px)" srcSet="/sustainabilitymain.jpg" />
-              <img src="/sustainabilitymain.jpg" alt="" className="w-full h-full object-cover object-center" />
+              <img src="/sustainabilitymain.jpg" alt="Energy Management and Sustainability Services by Ina TechFM" className="w-full h-full object-cover object-center" />
             </picture>
             <video
               ref={videoRef}

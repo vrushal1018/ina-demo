@@ -81,6 +81,9 @@ export default function AboutUsHeroSection() {
       </div>
 
       <div className="relative z-10 mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 w-full flex flex-col items-start">
+        <h1 className="sr-only">
+          About Ina TechFM — Integrated Facility Management and Engineering Services Company in India
+        </h1>
         <div className="grid grid-cols-1 items-center gap-12 lg:grid-cols-2 lg:gap-12">
           {/* LEFT CONTENT */}
           <div className="relative z-30">

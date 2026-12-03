@@ -55,7 +55,7 @@ export default function TechnicalServicesPage() {
             >
               <source media="(max-width: 768px)" srcSet="/technical-mobile-preview.webp" />
               <source media="(min-width: 769px)" srcSet="/technicalmain.avif" />
-              <img src="/technicalmain.avif" alt="" className="w-full h-full object-cover object-center" />
+              <img src="/technicalmain.avif" alt="Technical Facility Management and Engineering Services by Ina TechFM" className="w-full h-full object-cover object-center" />
             </picture>
             <video
               ref={videoRef}

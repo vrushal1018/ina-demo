@@ -15,7 +15,6 @@ const poppins = Poppins({
 export const viewport: Viewport = {
   width: "device-width",
   initialScale: 1,
-  maximumScale: 1,
   themeColor: "#1A95D1",
 };
 
@@ -26,10 +25,15 @@ export const metadata: Metadata = {
     template: "%s | Ina TechFM",
   },
   description:
-    "Leading facility management company in India delivering integrated facility management services, technical engineering, MEP maintenance, energy management, and 24x7 operations across 55+ cities.",
+    "Leading facility management company in India delivering integrated facility management services, technical engineering, MEP maintenance, HVAC, energy management, and 24x7 operations across 55+ cities.",
   applicationName: "Ina TechFM",
   alternates: {
     canonical: "https://inatechfmglobal.com",
+  },
+  verification: {
+    google:
+      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
+      "J68MQOESnVEg49JVo9NFniTo13hIJ2q5Rc0_v81eSxc",
   },
   keywords: [
     "Integrated Facility Management Services in India",
@@ -38,10 +42,17 @@ export const metadata: Metadata = {
     "Hard Facility Management Services",
     "Technical Facility Management Services",
     "Engineering Maintenance Services",
+    "MEP Maintenance Services India",
+    "HVAC Maintenance Services",
+    "Predictive Maintenance Services",
+    "Preventive Maintenance Services",
     "Facility Transition Management",
     "Energy Management Services",
     "Facility Management Audits",
     "Allied Facility Management Services",
+    "Fire Life Safety Maintenance",
+    "Plumbing and Sanitation Services",
+    "Building Fabric Maintenance",
     "Ina TechFM",
     "Facility Management India",
   ],
@@ -95,13 +106,34 @@ export const metadata: Metadata = {
 
 const jsonLdOrganization = {
   "@context": "https://schema.org",
-  "@type": "Corporation",
+  "@type": ["Corporation", "LocalBusiness"],
+  "@id": "https://inatechfmglobal.com/#organization",
   name: "Ina TechFM",
   alternateName: "Ina TechFM Global",
   url: "https://inatechfmglobal.com",
   logo: "https://inatechfmglobal.com/Ina%20TechFM%20Logo%20white.png",
+  image: "https://inatechfmglobal.com/og-image.png",
   description:
-    "Leading facility management company in India providing integrated facility management services, technical FM, hard FM, energy management, and engineering maintenance.",
+    "Leading facility management company in India providing integrated facility management services, technical FM, hard FM, energy management, and engineering maintenance across 55+ cities.",
+  foundingDate: "2018",
+  telephone: "+91-9326906715",
+  email: "connect@inatechfmglobal.com",
+  address: {
+    "@type": "PostalAddress",
+    streetAddress: "1st Floor, MBC Park, Kasarvadavli, Near Big Mall",
+    addressLocality: "Thane (W)",
+    addressRegion: "Maharashtra",
+    postalCode: "400615",
+    addressCountry: "IN",
+  },
+  contactPoint: {
+    "@type": "ContactPoint",
+    telephone: "+91-9326906715",
+    contactType: "customer service",
+    email: "connect@inatechfmglobal.com",
+    areaServed: "IN",
+    availableLanguage: ["English", "Hindi"],
+  },
   areaServed: {
     "@type": "Country",
     name: "India",
