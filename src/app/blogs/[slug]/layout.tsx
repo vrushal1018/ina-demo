@@ -13,7 +13,7 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const post = getBlogBySlug(slug) || blogs[0];
-  const canonicalUrl = `https://inatechfmglobal.com/blogs/${post.slug}`;
+  const canonicalUrl = `https://www.inatechfm.com/blogs/${post.slug}`;
 
   return {
     title: post.title,
@@ -47,7 +47,7 @@ export async function generateMetadata({
 export default async function BlogDetailLayout({ params, children }: Props) {
   const { slug } = await params;
   const post = getBlogBySlug(slug) || blogs[0];
-  const canonicalUrl = `https://inatechfmglobal.com/blogs/${post.slug}`;
+  const canonicalUrl = `https://www.inatechfm.com/blogs/${post.slug}`;
 
   const jsonLd = {
     "@context": "https://schema.org",
@@ -55,14 +55,14 @@ export default async function BlogDetailLayout({ params, children }: Props) {
     headline: post.title,
     description: post.description,
     image: post.imageUrl
-      ? `https://inatechfmglobal.com${post.imageUrl}`
-      : "https://inatechfmglobal.com/og-image.png",
+      ? `https://www.inatechfm.com${post.imageUrl}`
+      : "https://www.inatechfm.com/og-image.png",
     datePublished: post.date,
     author: {
       "@type": "Organization",
       name: post.author || "Ina TechFM",
     },
-    publisher: { "@id": "https://inatechfmglobal.com/#organization" },
+    publisher: { "@id": "https://www.inatechfm.com/#organization" },
     mainEntityOfPage: {
       "@type": "WebPage",
       "@id": canonicalUrl,

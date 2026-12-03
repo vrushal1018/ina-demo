@@ -19,7 +19,7 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://inatechfmglobal.com"),
+  metadataBase: new URL("https://www.inatechfm.com"),
   title: {
     default: "Integrated Facility Management Services in India | Ina TechFM",
     template: "%s | Ina TechFM",
@@ -28,12 +28,17 @@ export const metadata: Metadata = {
     "Leading facility management company in India delivering integrated facility management services, technical engineering, MEP maintenance, HVAC, energy management, and 24x7 operations across 55+ cities.",
   applicationName: "Ina TechFM",
   alternates: {
-    canonical: "https://inatechfmglobal.com",
+    canonical: "https://www.inatechfm.com",
   },
   verification: {
-    google:
-      process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION ||
-      "J68MQOESnVEg49JVo9NFniTo13hIJ2q5Rc0_v81eSxc",
+    google: Array.from(
+      new Set([
+        "vuNUMRvnb2DCgI-X6FaYXt1-rwnlsZqBH9aOv-mMtZ4",
+        ...(process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION
+          ? [process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION]
+          : []),
+      ])
+    ),
   },
   keywords: [
     "Integrated Facility Management Services in India",
@@ -56,7 +61,7 @@ export const metadata: Metadata = {
     "Ina TechFM",
     "Facility Management India",
   ],
-  authors: [{ name: "Ina TechFM", url: "https://inatechfmglobal.com" }],
+  authors: [{ name: "Ina TechFM", url: "https://www.inatechfm.com" }],
   creator: "Ina TechFM",
   publisher: "Ina TechFM",
   icons: {
@@ -73,7 +78,7 @@ export const metadata: Metadata = {
   openGraph: {
     type: "website",
     locale: "en_IN",
-    url: "https://inatechfmglobal.com",
+    url: "https://www.inatechfm.com",
     siteName: "Ina TechFM",
     title: "Integrated Facility Management Services in India | Ina TechFM",
     description:
@@ -107,12 +112,12 @@ export const metadata: Metadata = {
 const jsonLdOrganization = {
   "@context": "https://schema.org",
   "@type": ["Corporation", "LocalBusiness"],
-  "@id": "https://inatechfmglobal.com/#organization",
+  "@id": "https://www.inatechfm.com/#organization",
   name: "Ina TechFM",
   alternateName: "Ina TechFM Global",
-  url: "https://inatechfmglobal.com",
-  logo: "https://inatechfmglobal.com/Ina%20TechFM%20Logo%20white.png",
-  image: "https://inatechfmglobal.com/og-image.png",
+  url: "https://www.inatechfm.com",
+  logo: "https://www.inatechfm.com/Ina%20TechFM%20Logo%20white.png",
+  image: "https://www.inatechfm.com/og-image.png",
   description:
     "Leading facility management company in India providing integrated facility management services, technical FM, hard FM, energy management, and engineering maintenance across 55+ cities.",
   foundingDate: "2018",
@@ -147,7 +152,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Integrated Facility Management Services in India",
-          url: "https://inatechfmglobal.com",
+          url: "https://www.inatechfm.com",
         },
       },
       {
@@ -155,7 +160,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Hard Facility Management Services",
-          url: "https://inatechfmglobal.com/services/hard-fm",
+          url: "https://www.inatechfm.com/services/hard-fm",
         },
       },
       {
@@ -163,7 +168,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Technical Facility Management Services",
-          url: "https://inatechfmglobal.com/services/technical-services",
+          url: "https://www.inatechfm.com/services/technical-services",
         },
       },
       {
@@ -171,7 +176,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Engineering Maintenance Services",
-          url: "https://inatechfmglobal.com/services/technical-services",
+          url: "https://www.inatechfm.com/services/technical-services",
         },
       },
       {
@@ -179,7 +184,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Facility Transition Management",
-          url: "https://inatechfmglobal.com/services/transition-services",
+          url: "https://www.inatechfm.com/services/transition-services",
         },
       },
       {
@@ -187,7 +192,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Energy Management Services",
-          url: "https://inatechfmglobal.com/services/sustainability-services",
+          url: "https://www.inatechfm.com/services/sustainability-services",
         },
       },
       {
@@ -195,7 +200,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Facility Management Audits",
-          url: "https://inatechfmglobal.com/services/audit-and-offerings",
+          url: "https://www.inatechfm.com/services/audit-and-offerings",
         },
       },
       {
@@ -203,7 +208,7 @@ const jsonLdOrganization = {
         itemOffered: {
           "@type": "Service",
           name: "Allied Facility Management Services",
-          url: "https://inatechfmglobal.com/services/allied-services",
+          url: "https://www.inatechfm.com/services/allied-services",
         },
       },
     ],

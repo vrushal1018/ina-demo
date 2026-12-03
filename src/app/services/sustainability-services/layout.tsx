@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Expert energy management services and sustainable facility solutions across India. Power consumption optimization, carbon footprint reduction, green audits, and ESG compliance.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/services/sustainability-services",
+    canonical: "https://www.inatechfm.com/services/sustainability-services",
   },
   keywords: [
     "Energy Management Services",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Energy Management Services & Sustainability Solutions | Ina TechFM",
     description:
       "Enterprise energy management services and sustainability solutions for modern facilities across India.",
-    url: "https://inatechfmglobal.com/services/sustainability-services",
+    url: "https://www.inatechfm.com/services/sustainability-services",
     type: "website",
     images: [
       {
@@ -47,7 +47,7 @@ const jsonLd = {
   provider: {
     "@type": "Corporation",
     name: "Ina TechFM",
-    url: "https://inatechfmglobal.com",
+    url: "https://www.inatechfm.com",
   },
   areaServed: {
     "@type": "Country",
@@ -55,7 +55,7 @@ const jsonLd = {
   },
   description:
     "Comprehensive energy management services and sustainability solutions that optimize building energy consumption, lower utility costs, and drive carbon reduction.",
-  url: "https://inatechfmglobal.com/services/sustainability-services",
+  url: "https://www.inatechfm.com/services/sustainability-services",
 };
 
 export default function SustainabilityServicesLayout({

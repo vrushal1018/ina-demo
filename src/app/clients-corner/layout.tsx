@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Explore Ina TechFM's 290+ enterprise clients and partners across 5-star hospitality, shopping malls, multi-specialty healthcare, IT/ITES parks, residential townships, and corporate towers in India.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/clients-corner",
+    canonical: "https://www.inatechfm.com/clients-corner",
   },
   keywords: [
     "Ina TechFM Clients",
@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     title: "Clients Corner | Ina TechFM Enterprise Partners",
     description:
       "Trusted by India's leading hospitality, healthcare, retail, residential, and corporate organizations.",
-    url: "https://inatechfmglobal.com/clients-corner",
+    url: "https://www.inatechfm.com/clients-corner",
     type: "website",
     images: [{ url: "/og-image.png", width: 1200, height: 630, alt: "Ina TechFM Clients Corner" }],
   },
@@ -34,12 +34,12 @@ const jsonLd = {
   "@context": "https://schema.org",
   "@type": "CollectionPage",
   name: "Clients Corner - Ina TechFM Partners",
-  url: "https://inatechfmglobal.com/clients-corner",
+  url: "https://www.inatechfm.com/clients-corner",
   breadcrumb: {
     "@type": "BreadcrumbList",
     itemListElement: [
-      { "@type": "ListItem", position: 1, name: "Home", item: "https://inatechfmglobal.com" },
-      { "@type": "ListItem", position: 2, name: "Clients Corner", item: "https://inatechfmglobal.com/clients-corner" },
+      { "@type": "ListItem", position: 1, name: "Home", item: "https://www.inatechfm.com" },
+      { "@type": "ListItem", position: 2, name: "Clients Corner", item: "https://www.inatechfm.com/clients-corner" },
     ],
   },
 };

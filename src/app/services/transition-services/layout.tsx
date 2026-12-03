@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Structured facility transition management and site mobilization across India. Ensuring seamless operational takeover, asset tagging, risk mitigation, and SLA continuity.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/services/transition-services",
+    canonical: "https://www.inatechfm.com/services/transition-services",
   },
   keywords: [
     "Facility Transition Management",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Facility Transition Management & Site Mobilization | Ina TechFM",
     description:
       "Structured facility transition management services ensuring smooth takeover and operational continuity across facilities in India.",
-    url: "https://inatechfmglobal.com/services/transition-services",
+    url: "https://www.inatechfm.com/services/transition-services",
     type: "website",
     images: [
       {
@@ -47,7 +47,7 @@ const jsonLd = {
   provider: {
     "@type": "Corporation",
     name: "Ina TechFM",
-    url: "https://inatechfmglobal.com",
+    url: "https://www.inatechfm.com",
   },
   areaServed: {
     "@type": "Country",
@@ -55,7 +55,7 @@ const jsonLd = {
   },
   description:
     "Comprehensive facility transition management covering site mobilization, asset verification, team onboarding, and SLA assurance for enterprise clients.",
-  url: "https://inatechfmglobal.com/services/transition-services",
+  url: "https://www.inatechfm.com/services/transition-services",
 };
 
 export default function TransitionServicesLayout({

@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Professional allied facility management services across India. Support operations, guest room maintenance, Ken Fixit rapid response teams, and workplace support services.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/services/allied-services",
+    canonical: "https://www.inatechfm.com/services/allied-services",
   },
   keywords: [
     "Allied Facility Management Services",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Allied Facility Management Services | Ina TechFM India",
     description:
       "Professional allied facility management services designed to complement and enhance day-to-day facility operations across India.",
-    url: "https://inatechfmglobal.com/services/allied-services",
+    url: "https://www.inatechfm.com/services/allied-services",
     type: "website",
     images: [
       {
@@ -47,7 +47,7 @@ const jsonLd = {
   provider: {
     "@type": "Corporation",
     name: "Ina TechFM",
-    url: "https://inatechfmglobal.com",
+    url: "https://www.inatechfm.com",
   },
   areaServed: {
     "@type": "Country",
@@ -55,7 +55,7 @@ const jsonLd = {
   },
   description:
     "End-to-end allied facility management services including Ken Fixit response teams, guest room PPM, and specialized operations support across India.",
-  url: "https://inatechfmglobal.com/services/allied-services",
+  url: "https://www.inatechfm.com/services/allied-services",
 };
 
 export default function AlliedServicesLayout({

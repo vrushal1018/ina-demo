@@ -5,7 +5,7 @@ export const metadata: Metadata = {
   description:
     "Comprehensive facility management audits, engineering diagnostics, electrical safety checks, and statutory compliance assessments across India.",
   alternates: {
-    canonical: "https://inatechfmglobal.com/services/audit-and-offerings",
+    canonical: "https://www.inatechfm.com/services/audit-and-offerings",
   },
   keywords: [
     "Facility Management Audits",
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
     title: "Facility Management Audits & Technical Assessments | Ina TechFM",
     description:
       "Diagnostic facility management audits and advisory solutions across commercial and industrial infrastructure in India.",
-    url: "https://inatechfmglobal.com/services/audit-and-offerings",
+    url: "https://www.inatechfm.com/services/audit-and-offerings",
     type: "website",
     images: [
       {
@@ -47,7 +47,7 @@ const jsonLd = {
   provider: {
     "@type": "Corporation",
     name: "Ina TechFM",
-    url: "https://inatechfmglobal.com",
+    url: "https://www.inatechfm.com",
   },
   areaServed: {
     "@type": "Country",
@@ -55,7 +55,7 @@ const jsonLd = {
   },
   description:
     "Comprehensive facility management audits, technical safety diagnostics, electrical audits, and regulatory compliance advisory for enterprises.",
-  url: "https://inatechfmglobal.com/services/audit-and-offerings",
+  url: "https://www.inatechfm.com/services/audit-and-offerings",
 };
 
 export default function AuditOfferingsLayout({
