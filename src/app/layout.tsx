@@ -143,6 +143,38 @@ const jsonLdOrganization = {
     "@type": "Country",
     name: "India",
   },
+  founders: [
+    {
+      "@type": "Person",
+      name: "Ranjit Patil",
+      jobTitle: "CEO & Co-Founder",
+      description:
+        "With 20+ years in client solutions and facility management, Ranjit Patil is known for his client-first approach and expertise in strategic growth and technology-driven FM.",
+      image: "https://www.inatechfm.com/director%20photos/Ranjit%20patil%20sir.jpeg",
+      sameAs: "https://www.linkedin.com/in/ranjit-patil-63a820169/",
+      worksFor: { "@id": "https://www.inatechfm.com/#organization" },
+    },
+    {
+      "@type": "Person",
+      name: "Lipson Paul",
+      jobTitle: "Executive Director & Co-Founder",
+      description:
+        "A finance and business strategy specialist with 16+ years of global FM experience, Lipson Paul has led business transformation and drives operational excellence.",
+      image: "https://www.inatechfm.com/director%20photos/lipson%20sir-whimsi.jpeg",
+      sameAs: "https://www.linkedin.com/in/lipsonpaul/",
+      worksFor: { "@id": "https://www.inatechfm.com/#organization" },
+    },
+    {
+      "@type": "Person",
+      name: "Jose TP",
+      jobTitle: "Managing Director & Co-Founder",
+      description:
+        "An engineering professional with 25+ years in Integrated Technical Facility Management, Jose TP is a first-generation entrepreneur who built a strong foundation for sustainable growth.",
+      image: "https://www.inatechfm.com/director%20photos/jose%20sir-whimsi.jpeg",
+      sameAs: "https://www.linkedin.com/in/josetp/",
+      worksFor: { "@id": "https://www.inatechfm.com/#organization" },
+    },
+  ],
   hasOfferCatalog: {
     "@type": "OfferCatalog",
     name: "Facility Management Services",

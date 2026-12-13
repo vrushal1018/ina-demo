@@ -100,7 +100,7 @@ export default function InteractiveTeamSlider() {
                       {/* eslint-disable-next-line @next/next/no-img-element */}
                       <img
                         src={encodeURI(member.image)}
-                        alt={member.name}
+                        alt={`${member.name} - ${member.role} and Co-Founder at Ina TechFM`}
                         decoding="async"
                         className={`w-full h-full ${member.image.toLowerCase().endsWith('.png')
                           ? 'object-contain object-bottom'
@@ -121,6 +121,7 @@ export default function InteractiveTeamSlider() {
                       <p className="text-sm text-ina-grey font-medium mt-1">
                         {member.role}
                       </p>
+                      <p className="sr-only">{member.bio.join(' ')}</p>
 
                       <div className="mt-4 pt-4 border-t border-ina-blue/15 flex items-center justify-center gap-1.5 text-xs font-semibold text-ina-blue group-hover:gap-2.5 transition-all">
                         <span></span>
@@ -154,7 +155,7 @@ export default function InteractiveTeamSlider() {
                   {/* eslint-disable-next-line @next/next/no-img-element */}
                   <img
                     src={encodeURI(selectedMember.image)}
-                    alt={selectedMember.name}
+                    alt={`${selectedMember.name} - ${selectedMember.role} and Co-Founder at Ina TechFM`}
                     decoding="async"
                     className={`w-full h-full ${selectedMember.image.toLowerCase().endsWith('.png')
                       ? 'object-contain object-bottom'
