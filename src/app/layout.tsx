@@ -39,6 +39,9 @@ export const metadata: Metadata = {
           : []),
       ])
     ),
+    other: {
+      "msvalidate.01": "32A6225462D12E6905553C6924838B03",
+    },
   },
   keywords: [
     "Integrated Facility Management Services in India",
@@ -58,6 +61,9 @@ export const metadata: Metadata = {
     "Fire Life Safety Maintenance",
     "Plumbing and Sanitation Services",
     "Building Fabric Maintenance",
+    "Facility Management Companies in Mumbai",
+    "Facility Management Services in Mumbai",
+    "Facility Management Company Pan India",
     "Ina TechFM",
     "Facility Management India",
   ],
@@ -139,10 +145,22 @@ const jsonLdOrganization = {
     areaServed: "IN",
     availableLanguage: ["English", "Hindi"],
   },
-  areaServed: {
-    "@type": "Country",
-    name: "India",
-  },
+  areaServed: [
+    { "@type": "Country", name: "India" },
+    { "@type": "City", name: "Mumbai" },
+    { "@type": "City", name: "Thane" },
+    { "@type": "City", name: "Navi Mumbai" },
+    { "@type": "City", name: "Pune" },
+    { "@type": "City", name: "Delhi" },
+    { "@type": "City", name: "Gurugram" },
+    { "@type": "City", name: "Noida" },
+    { "@type": "City", name: "Bengaluru" },
+    { "@type": "City", name: "Hyderabad" },
+    { "@type": "City", name: "Chennai" },
+    { "@type": "City", name: "Ahmedabad" },
+    { "@type": "City", name: "Kolkata" },
+    { "@type": "City", name: "Goa" },
+  ],
   founders: [
     {
       "@type": "Person",
