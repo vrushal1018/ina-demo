@@ -4,6 +4,7 @@ import "./globals.css";
 import LoadingScreen from "@/components/LoadingScreen";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
 import Footer from "@/components/Footer";
+import ChristmasTheme from "@/components/ChristmasTheme";
 
 const poppins = Poppins({
   variable: "--font-poppins",
@@ -278,6 +279,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         />
         <ScrollProgressBar />
         <LoadingScreen />
+        <ChristmasTheme />
         <div className="flex-grow w-full max-w-full overflow-x-clip">
           {children}
         </div>
