@@ -31,7 +31,7 @@ function extras(r,rm){
  '@media(max-width:600px){.orn{display:none}}';
  r.appendChild(st);
  var d=document.createElement('div');d.className='pile';r.appendChild(d);
- if(!rm){[10,24,38,54,70,84,94].forEach(function(p,i){var o=document.createElement('div');o.className='orn';o.style.cssText='left:'+p+'%;--h:'+(8+(i%3)*9)+'px;--c:'+['#e0243f','#f2b632','#2fbf71','#1A95D1'][i%4]+';animation-delay:-'+i*.4+'s';o.innerHTML='<i></i><b></b>';r.appendChild(o)})}
+ if(!rm){[2,32,48,64,78,88,96].forEach(function(p,i){var o=document.createElement('div');o.className='orn';o.style.cssText='left:'+p+'%;--h:'+(8+(i%3)*9)+'px;--c:'+['#e0243f','#f2b632','#2fbf71','#1A95D1'][i%4]+';animation-delay:-'+i*.4+'s';o.innerHTML='<i></i><b></b>';r.appendChild(o)})}
  var el=document.createElement('div');el.className='santa';el.innerHTML='<div class="bub"></div>'+SANTA;r.appendChild(el);
  var bub=el.querySelector('.bub'),busy=false,lines=['Ho Ho Ho! Merry Christmas! 🎄','Have you been good this year? 🎅','Happy Holidays from Ina TechFM! 🎁'],li=0;
  function say(t,ms){bub.textContent=t;bub.classList.add('on');TT.push(setTimeout(function(){bub.classList.remove('on')},ms||2600))}
@@ -97,9 +97,8 @@ function init(){
  function add(h){var d=document.createElement('div');d.innerHTML=h;while(d.firstChild)r.appendChild(d.firstChild)}
  if(CFG.lights)add('<div class="lights">'+'<i></i>'.repeat(bulbCount)+'</div>');
  if(CFG.snow){cv=document.createElement('canvas');cv.style.cssText='position:fixed;inset:0;pointer-events:none';r.appendChild(cv);snow(cv,rm)}
- if(CFG.countdown){add('<div class="cd"><button class="x" title="Hide">×</button><b id="ct">🎆 New Year countdown</b><div class="t" id="tt"></div></div>');
-  r.querySelector('.x').onclick=function(){r.querySelector('.cd').remove();clearInterval(tm);try{sessionStorage.setItem('inaXcd','1')}catch(e){}};
-  try{if(sessionStorage.getItem('inaXcd')){r.querySelector('.cd').remove()}}catch(e){} tick(r);tm=setInterval(function(){tick(r)},1000)}
+ if(CFG.countdown){add('<div class="cd"><b id="ct">🎆 New Year countdown</b><div class="t" id="tt"></div></div>');
+  tick(r);tm=setInterval(function(){tick(r)},1000)}
  add('<div class="pop" id="pop"><h4>'+FACE+'Season’s Greetings</h4><div id="wish"></div><div class="fm"><label for="em">Get a Christmas greeting in your inbox 💌</label><input id="em" type="email" placeholder="you@company.com" maxlength="120" autocomplete="email"><input id="hp" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;opacity:0"><label class="ck"><input type="checkbox" id="cs"> I agree to receive this one-time greeting email from Ina TechFM.</label><button id="sd">Send my greeting 🎁</button><div id="st" role="status"></div></div></div>');
  var dk='<div class="dock">';
   dk+='<button class="s" id="snw" title="Toggle snow">❄</button>';
