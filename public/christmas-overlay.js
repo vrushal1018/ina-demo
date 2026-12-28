@@ -15,6 +15,7 @@ var SLEIGH=`<svg viewBox="0 0 410 140" width="250" xmlns="http://www.w3.org/2000
 function extras(r,rm){
  var st=document.createElement('style');st.textContent=
  '.santa{position:fixed;left:0;bottom:10px;width:108px;transform:translate3d(-160px,0,0);pointer-events:auto;cursor:pointer;will-change:transform}'+
+ '.santa svg,.sl svg{width:100%;height:auto;display:block}'+
  '.lg{transform-box:fill-box;transform-origin:50% 0}.arm{transform-origin:89px 88px}.dl{transform-box:fill-box;transform-origin:50% 0}.dA{animation:gal .55s ease-in-out infinite alternate}.dB{animation:gal .55s ease-in-out infinite alternate-reverse}@keyframes gal{from{transform:rotate(-14deg)}to{transform:rotate(14deg)}}'+
  '.santa.walk .lg.l{animation:step .45s ease-in-out infinite alternate}.santa.walk .lg.r{animation:step .45s ease-in-out infinite alternate-reverse}'+
  '@keyframes step{from{transform:rotate(-20deg)}to{transform:rotate(20deg)}}'+
@@ -28,7 +29,7 @@ function extras(r,rm){
  '.orn b{display:block;width:18px;height:18px;border-radius:50%;background:radial-gradient(circle at 30% 28%,rgba(255,255,255,.85),var(--c) 55%)}'+
  '@keyframes swing{from{transform:rotate(-8deg)}to{transform:rotate(8deg)}}'+
  '.sl{position:fixed;top:28px;left:0;width:250px;line-height:0;pointer-events:none;will-change:transform;animation:fly 14s linear forwards}@keyframes fly{0%{transform:translate3d(-300px,0,0)}50%{transform:translate3d(calc(50vw - 125px),22px,0)}100%{transform:translate3d(calc(100vw + 60px),0,0)}}'+
- '@media(max-width:600px){.orn{display:none}}';
+ '@media(max-width:600px){.orn{display:none}.santa{width:76px;bottom:6px}.santa .bub{font-size:11px;padding:6px 9px;max-width:140px}.sl{width:155px;top:22px}}';
  r.appendChild(st);
  var d=document.createElement('div');d.className='pile';r.appendChild(d);
  if(!rm){[2,32,48,64,78,88,96].forEach(function(p,i){var o=document.createElement('div');o.className='orn';o.style.cssText='left:'+p+'%;--h:'+(8+(i%3)*9)+'px;--c:'+['#e0243f','#f2b632','#2fbf71','#1A95D1'][i%4]+';animation-delay:-'+i*.4+'s';o.innerHTML='<i></i><b></b>';r.appendChild(o)})}
@@ -36,7 +37,8 @@ function extras(r,rm){
  var bub=el.querySelector('.bub'),busy=false,lines=['Ho Ho Ho! Merry Christmas! 🎄','Have you been good this year? 🎅','Happy Holidays from Ina TechFM! 🎁'],li=0;
  function say(t,ms){bub.textContent=t;bub.classList.add('on');TT.push(setTimeout(function(){bub.classList.remove('on')},ms||2600))}
  function run(){if(busy)return;busy=true;el.style.transition='none';el.style.transform='translate3d(-160px,0,0)';el.className='santa walk';void el.offsetWidth;
-  var mid=Math.max(10,innerWidth/2-54);
+  var half=innerWidth<600?38:54;
+  var mid=Math.max(10,innerWidth/2-half);
   el.style.transition='transform 4s linear';el.style.transform='translate3d('+mid+'px,0,0)';
   TT.push(setTimeout(function(){el.className='santa wave';say(lines[li++%3],3600);rain(r,8)},4000));
   TT.push(setTimeout(function(){el.className='santa walk';el.style.transition='transform 4.5s linear';el.style.transform='translate3d('+(innerWidth+30)+'px,0,0)'},8600));
@@ -65,7 +67,7 @@ function extras2(r,rm){
  '.tl{animation:tw 1.6s infinite;will-change:opacity}'+
  '.wb{position:fixed;top:34px;left:50%;transform:translate3d(-50%,-140%,0);background:linear-gradient(90deg,#b3122b,#1f7a4d);color:#fff;font-weight:700;padding:10px 30px;border-radius:30px;box-shadow:0 8px 24px rgba(0,0,0,.3);border:2px solid #f2b632;font-size:22px;letter-spacing:.5px;text-align:center;width:max-content;max-width:92vw;pointer-events:none;will-change:transform;animation:drop 6s ease-in-out forwards}'+
  '@keyframes drop{12%,84%{transform:translate3d(-50%,0,0)}100%{transform:translate3d(-50%,-160%,0)}}'+
- '@media(max-width:600px){.scene .tr{display:none}.snow{transform:scale(.85);transform-origin:bottom right}}';
+ '@media(max-width:600px){.scene{right:52px;bottom:4px}.scene .tr{display:none}.snow{transform:scale(.66);transform-origin:bottom right}.wb{font-size:16px;padding:8px 20px;top:22px}}@media(max-width:359px){.scene{display:none}}';
  r.appendChild(st);
  var sc=document.createElement('div');sc.className='scene';sc.innerHTML='<div class="tr">'+TREE+'</div><div class="snow"><div class="bub"></div>'+SNOWMAN+'</div>';r.appendChild(sc);
  var sn=sc.querySelector('.snow'),bb=sn.querySelector('.bub'),ls=['Brrr! Stay warm! ⛄','Nice to meet you! 🥕','Snow much fun! ❄'],k=0;
@@ -90,9 +92,9 @@ function init(){
  '.dock{position:fixed;right:14px;bottom:14px;display:flex;flex-direction:column;gap:8px;align-items:flex-end;pointer-events:none}'+
  '.dock button{pointer-events:auto;cursor:pointer;border:0;border-radius:50%;width:46px;height:46px;font-size:22px;background:#fff;box-shadow:0 4px 14px rgba(0,0,0,.25)}'+
  '.dock button.g{background:#c8102e;will-change:transform;animation:bob 2.2s infinite}.dock button.s{width:36px;height:36px;font-size:16px}@keyframes bob{50%{transform:translate3d(0,-5px,0)}}'+
- '.pop{pointer-events:auto;position:fixed;right:14px;bottom:78px;width:290px;max-width:calc(100vw - 28px);background:#fff;color:#12304a;border-radius:14px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);border-top:4px solid #c8102e;display:none;font-size:14px}.pop.on{display:block}'+
+ '.pop{pointer-events:auto;position:fixed;right:14px;bottom:78px;width:290px;max-width:calc(100vw - 28px);max-height:calc(100dvh - 96px);overflow-y:auto;background:#fff;color:#12304a;border-radius:14px;padding:16px;box-shadow:0 10px 30px rgba(0,0,0,.35);border-top:4px solid #c8102e;display:none;font-size:14px}.pop.on{display:block}'+
  '.pop h4{margin:0 0 6px;font-size:15px}.pop a{display:inline-block;margin-top:8px;background:#1A95D1;color:#fff;padding:7px 14px;border-radius:18px;text-decoration:none;font-size:13px}'+
- '@media(prefers-color-scheme:dark){.pop{background:#12273a;color:#e8f3fb}}@media(max-width:600px){.cd{max-width:200px}.t div{min-width:34px}}'+
+ '@media(prefers-color-scheme:dark){.pop{background:#12273a;color:#e8f3fb}}@media(max-width:600px){.cd{left:8px;bottom:10px;padding:6px 8px;border-radius:12px;max-width:162px}.cd b{font-size:11px;margin-bottom:3px}.t{gap:4px}.t div{min-width:29px;padding:3px 4px;border-radius:6px}.t strong{font-size:13px}.t small{font-size:8px}.dock{right:8px;bottom:10px;gap:6px}.dock button{width:40px;height:40px;font-size:18px}.dock button.s{width:32px;height:32px;font-size:14px}.pop{left:10px;right:10px;bottom:62px;width:auto;max-width:none;padding:14px}}'+
  '</style>';
  function add(h){var d=document.createElement('div');d.innerHTML=h;while(d.firstChild)r.appendChild(d.firstChild)}
  if(CFG.lights)add('<div class="lights">'+'<i></i>'.repeat(bulbCount)+'</div>');
