@@ -3,9 +3,7 @@
 export const XMAS_EMAIL_SETTINGS = {
   SITE: "https://www.inatechfm.com",
   BRAND: "Ina TechFM",
-  OFFER_TEXT: "Your Christmas gift: a complimentary facility health check for your site.",
-  OFFER_VALID: "Valid until 31 January 2027",
-  CTA_TEXT: "Talk to our experts",
+  CTA_TEXT: "Visit Ina TechFM",
 };
 
 const FREE_PROVIDERS = new Set([
@@ -113,18 +111,16 @@ export function buildXmasEmail(who: RecipientIdentity): {
   const wish =
     "Wishing you" +
     (co && !isTeam ? ` and everyone at <b>${co}</b>` : "") +
-    " a joyful Christmas filled with warmth, laughter and time with the people who matter most.";
+    " a joyful Christmas filled with warmth, laughter, peace, and cherished moments with the people who matter most.";
   const wishText = wish.replace(/<[^>]+>/g, "");
 
-  const body2 = `At ${S.BRAND}, our 3,000+ professionals across 55+ cities work 24&times;7 so that your buildings, systems and people keep running smoothly, today and all through the holidays.`;
+  const wish2 =
+    "May the coming New Year bring good health, new milestones, and lasting prosperity to your teams, partners, and families.";
 
-  const offer = S.OFFER_TEXT
-    ? `<tr><td style="padding:0 32px 8px"><table width="100%" cellpadding="0" cellspacing="0" style="background:#fff8e6;border:2px dashed #f2b632;border-radius:12px"><tr><td align="center" style="padding:18px 16px;font:15px/1.5 Arial,sans-serif;color:#7a4a00"><div style="font-size:30px;line-height:1">&#127873;</div><b>${esc(
-        S.OFFER_TEXT
-      )}</b><br><span style="font-size:12px;color:#a06a00">${esc(
-        S.OFFER_VALID
-      )}</span></td></tr></table></td></tr>`
-    : "";
+  const body3 = `At ${S.BRAND}, our 3,000+ professionals across 55+ cities work 24&times;7 so that your buildings, systems, and people keep running smoothly—today, through the festive season, and all year ahead.`;
+
+  const festiveNote =
+    '<tr><td style="padding:4px 32px 10px"><table width="100%" cellpadding="0" cellspacing="0" style="background:#f4f9fd;border-left:4px solid #1A95D1;border-radius:10px"><tr><td style="padding:14px 18px;font:14px/1.6 Arial,sans-serif;color:#12304a"><i>&ldquo;Here&rsquo;s to brighter spaces, seamless operations, and a wonderful New Year together.&rdquo;</i></td></tr></table></td></tr>';
 
   const html =
     '<!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light only"><title>Merry Christmas from ' +
@@ -140,11 +136,13 @@ export function buildXmasEmail(who: RecipientIdentity): {
     name +
     ',</p><p style="margin:0 0 14px">' +
     wish +
+    '</p><p style="margin:0 0 14px">' +
+    wish2 +
     '</p><p style="margin:0 0 6px">' +
-    body2 +
+    body3 +
     "</p></td></tr>" +
-    offer +
-    '<tr><td align="center" style="padding:20px 32px 8px"><a href="' +
+    festiveNote +
+    '<tr><td align="center" style="padding:18px 32px 8px"><a href="' +
     S.SITE +
     '" style="display:inline-block;background:#1A95D1;color:#ffffff;text-decoration:none;font:bold 15px Arial,sans-serif;padding:13px 30px;border-radius:26px">' +
     esc(S.CTA_TEXT) +
@@ -164,8 +162,9 @@ export function buildXmasEmail(who: RecipientIdentity): {
   const text =
     `Dear ${who.name},\n\n` +
     `${wishText}\n\n` +
-    `At ${S.BRAND}, our 3,000+ professionals across 55+ cities work 24x7 so that your buildings, systems and people keep running smoothly, today and all through the holidays.\n\n` +
-    (S.OFFER_TEXT ? `${S.OFFER_TEXT} (${S.OFFER_VALID})\n\n` : "") +
+    `${wish2}\n\n` +
+    `At ${S.BRAND}, our 3,000+ professionals across 55+ cities work 24x7 so that your buildings, systems, and people keep running smoothly—today, through the festive season, and all year ahead.\n\n` +
+    `"Here's to brighter spaces, seamless operations, and a wonderful New Year together."\n\n` +
     `${S.CTA_TEXT}: ${S.SITE}\n\n` +
     `With warm wishes,\nTeam ${S.BRAND}\n\n` +
     `You received this one-time greeting because you requested it on our website.`;
@@ -176,4 +175,3 @@ export function buildXmasEmail(who: RecipientIdentity): {
     text,
   };
 }
-
