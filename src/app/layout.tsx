@@ -165,8 +165,11 @@ const jsonLdOrganization = {
   founders: [
     {
       "@type": "Person",
+      "@id": "https://www.inatechfm.com/about#ranjit-patil",
       name: "Ranjit Patil",
       jobTitle: "CEO & Co-Founder",
+      url: "https://www.inatechfm.com/about#ranjit-patil",
+      mainEntityOfPage: "https://www.inatechfm.com/about",
       description:
         "With 20+ years in client solutions and facility management, Ranjit Patil is known for his client-first approach and expertise in strategic growth and technology-driven FM.",
       image: "https://www.inatechfm.com/director%20photos/Ranjit%20patil%20sir.jpeg",
@@ -175,8 +178,11 @@ const jsonLdOrganization = {
     },
     {
       "@type": "Person",
+      "@id": "https://www.inatechfm.com/about#lipson-paul",
       name: "Lipson Paul",
       jobTitle: "Executive Director & Co-Founder",
+      url: "https://www.inatechfm.com/about#lipson-paul",
+      mainEntityOfPage: "https://www.inatechfm.com/about",
       description:
         "A finance and business strategy specialist with 16+ years of global FM experience, Lipson Paul has led business transformation and drives operational excellence.",
       image: "https://www.inatechfm.com/director%20photos/lipson%20sir-whimsi.jpeg",
@@ -185,8 +191,11 @@ const jsonLdOrganization = {
     },
     {
       "@type": "Person",
+      "@id": "https://www.inatechfm.com/about#jose-tp",
       name: "Jose TP",
       jobTitle: "Managing Director & Co-Founder",
+      url: "https://www.inatechfm.com/about#jose-tp",
+      mainEntityOfPage: "https://www.inatechfm.com/about",
       description:
         "An engineering professional with 25+ years in Integrated Technical Facility Management, Jose TP is a first-generation entrepreneur who built a strong foundation for sustainable growth.",
       image: "https://www.inatechfm.com/director%20photos/jose%20sir-whimsi.jpeg",
