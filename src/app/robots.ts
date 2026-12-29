@@ -1,27 +1,15 @@
 import type { MetadataRoute } from "next";
 
-export default function robots(): MetadataRoute.Robots {
-  const baseUrl = "https://www.inatechfm.com";
+const baseUrl = "https://www.inatechfm.com";
 
+export default function robots(): MetadataRoute.Robots {
   return {
-    rules: [
-      {
-        userAgent: "*",
-        allow: "/",
-        disallow: ["/api/", "/admin", "/admin/", "/linework-demo"],
-      },
-      {
-        userAgent: "Googlebot",
-        allow: "/",
-        disallow: ["/api/", "/admin", "/admin/", "/linework-demo"],
-      },
-      {
-        userAgent: "Bingbot",
-        allow: "/",
-        disallow: ["/api/", "/admin", "/admin/", "/linework-demo"],
-      },
-    ],
+    // One rule covers Googlebot and Bingbot too
+    rules: {
+      userAgent: "*",
+      allow: "/",
+      disallow: ["/api/", "/admin", "/linework-demo"],
+    },
     sitemap: `${baseUrl}/sitemap.xml`,
-    host: baseUrl,
   };
 }
