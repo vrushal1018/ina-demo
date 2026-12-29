@@ -88,6 +88,7 @@ export default function InteractiveTeamSlider() {
               {TEAM.map((member) => (
                 <div
                   key={member.id}
+                  id={member.name.toLowerCase().replace(/\s+/g, '-')}
                   onClick={() => setSelectedMember(member)}
                   className="w-full sm:w-[300px] lg:w-[320px] flex-shrink-0 group cursor-pointer transition-transform duration-300 hover:-translate-y-1.5"
                 >
@@ -122,6 +123,17 @@ export default function InteractiveTeamSlider() {
                         {member.role}
                       </p>
                       <p className="sr-only">{member.bio.join(' ')}</p>
+                      {member.linkedin && (
+                        <a
+                          href={member.linkedin}
+                          target="_blank"
+                          rel="me noopener noreferrer"
+                          className="sr-only"
+                          onClick={(e) => e.stopPropagation()}
+                        >
+                          {member.name} — {member.role} at Ina TechFM (LinkedIn)
+                        </a>
+                      )}
 
                       <div className="mt-4 pt-4 border-t border-ina-blue/15 flex items-center justify-center gap-1.5 text-xs font-semibold text-ina-blue group-hover:gap-2.5 transition-all">
                         <span></span>
