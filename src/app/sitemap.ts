@@ -1,94 +1,37 @@
 import type { MetadataRoute } from "next";
 import { blogs } from "@/data/blogs";
 
+const baseUrl = "https://www.inatechfm.com";
+
+// Add a page here only after it is live
+const staticPaths = [
+  "",
+  "/services/hard-fm",
+  "/services/technical-services",
+  "/services/transition-services",
+  "/services/sustainability-services",
+  "/services/audit-and-offerings",
+  "/services/allied-services",
+  "/about",
+  "/clients-corner",
+  "/careers",
+  "/blogs",
+  "/contact",
+];
+
+// Only report a date we really have; a fake "now" teaches Google to ignore lastmod
+function validDate(value?: string): Date | undefined {
+  if (!value) return undefined;
+  const date = new Date(value);
+  return Number.isNaN(date.getTime()) ? undefined : date;
+}
+
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://www.inatechfm.com";
-  const now = new Date();
-
-  // Core & Priority Service Pages
-  const routes: MetadataRoute.Sitemap = [
-    {
-      url: baseUrl,
-      lastModified: now,
-      changeFrequency: "daily",
-      priority: 1.0,
-    },
-    {
-      url: `${baseUrl}/services/hard-fm`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/technical-services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/transition-services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/sustainability-services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/audit-and-offerings`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/services/allied-services`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.95,
-    },
-    // Main Brand Pages
-    {
-      url: `${baseUrl}/about`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/clients-corner`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/careers`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/blogs`,
-      lastModified: now,
-      changeFrequency: "weekly",
-      priority: 0.8,
-    },
-    {
-      url: `${baseUrl}/contact`,
-      lastModified: now,
-      changeFrequency: "monthly",
-      priority: 0.8,
-    },
+  return [
+    ...staticPaths.map((path) => ({ url: `${baseUrl}${path}` })),
+    ...blogs.map((post) => ({
+      url: `${baseUrl}/blogs/${post.slug}`,
+      lastModified: validDate(post.date),
+    })),
   ];
-
-  // Dynamic Blog Detail Pages
-  const blogRoutes: MetadataRoute.Sitemap = blogs.map((post) => ({
-    url: `${baseUrl}/blogs/${post.slug}`,
-    lastModified: post.date ? new Date(post.date) : now,
-    changeFrequency: "monthly",
-    priority: 0.7,
-  }));
-
-  return [...routes, ...blogRoutes];
 }
